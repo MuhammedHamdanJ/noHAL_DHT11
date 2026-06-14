@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/graves/.espressif/tools/python/v5.5.3/venv/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11

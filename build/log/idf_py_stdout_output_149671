@@ -1,0 +1,18 @@
+Command: ninja all
+[1/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/noHAL_DHT11.c.obj
+[2/9] Performing build step for 'bootloader'
+[1/1] cd /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader/esp-idf/esptool_py && /home/graves/.espressif/tools/python/v5.5.3/venv/bin/python /home/graves/.espressif/v5.5.3/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader/bootloader.bin
+Bootloader binary size 0x6630 bytes. 0x9d0 bytes (9%) free.
+[3/9] No install step for 'bootloader'
+[4/9] Linking C static library esp-idf/main/libmain.a
+[5/9] Completed 'bootloader'
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable noHAL_DHT11.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.12.dev1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/noHAL_DHT11.bin
+[9/9] cd /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/esp-idf/esptool_py && /home/graves/.espressif/tools/python/v5.5.3/venv/bin/python /home/graves/.espressif/v5.5.3/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/partition_table/partition-table.bin /home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/noHAL_DHT11.bin
+noHAL_DHT11.bin binary size 0x27870 bytes. Smallest app partition is 0x100000 bytes. 0xd8790 bytes (85%) free.

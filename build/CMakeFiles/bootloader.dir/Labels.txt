@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/CMakeFiles/bootloader
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/CMakeFiles/bootloader.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/CMakeFiles/bootloader-complete.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/graves/projects/Embedded/ESP-IDF/noHAL_DHT11/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
