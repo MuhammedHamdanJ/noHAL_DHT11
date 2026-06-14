@@ -85,7 +85,8 @@ void app_main(void) {
       }
     }
     ESP_LOGI("info", "Humidity: %d.%d%% | Temperature: %d.%d°C | Checksum: %d",
-             dht_buf[0], dht_buf[1], dht_buf[2], dht_buf[3], dht_buf[4]);
+             dht_buf[0] / 2, dht_buf[1] / 2, dht_buf[2] / 2, dht_buf[3] / 2,
+             dht_buf[4] / 2);
     if (((dht_buf[0] + dht_buf[1] + dht_buf[2] + dht_buf[3]) - dht_buf[4]) !=
         0) {
       ESP_LOGE(
