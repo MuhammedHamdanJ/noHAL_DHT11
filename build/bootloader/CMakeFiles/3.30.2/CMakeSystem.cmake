@@ -1,6 +1,6 @@
-set(CMAKE_HOST_SYSTEM "Linux-7.0.11-arch1-1")
+set(CMAKE_HOST_SYSTEM "Linux-7.2.4-arch1-2")
 set(CMAKE_HOST_SYSTEM_NAME "Linux")
-set(CMAKE_HOST_SYSTEM_VERSION "7.0.11-arch1-1")
+set(CMAKE_HOST_SYSTEM_VERSION "7.2.4-arch1-2")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")
 
 include("/home/graves/.espressif/v5.5.3/esp-idf/tools/cmake/toolchain-esp32.cmake")

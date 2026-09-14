@@ -350,7 +350,7 @@ Mbed TLS_IS_TOP_LEVEL:STATIC=OFF
 Mbed TLS_SOURCE_DIR:STATIC=/home/graves/.espressif/v5.5.3/esp-idf/components/mbedtls/mbedtls
 
 //No help, variable specified on the command line.
-PYTHON:UNINITIALIZED=/home/graves/.espressif/tools/python/v5.5.3/venv/bin/python
+PYTHON:UNINITIALIZED=/home/graves/.espressif/python_env/idf5.5_py3.14_env/bin/python
 
 //No help, variable specified on the command line.
 PYTHON_DEPS_CHECKED:UNINITIALIZED=1
@@ -593,9 +593,9 @@ CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
 //Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
 C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS:INTERNAL=1
 //Details about finding Git
-FIND_PACKAGE_MESSAGE_DETAILS_Git:INTERNAL=[/usr/bin/git][v2.54.0()]
+FIND_PACKAGE_MESSAGE_DETAILS_Git:INTERNAL=[/usr/bin/git][v2.55.0()]
 //Details about finding Python3
-FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/graves/.espressif/tools/python/v5.5.3/venv/bin/python][cfound components: Interpreter ][v3.14.5()]
+FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/graves/.espressif/python_env/idf5.5_py3.14_env/bin/python][cfound components: Interpreter ][v3.14.7()]
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 //ADVANCED property for variable: GIT_EXECUTABLE
@@ -606,10 +606,10 @@ _GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
 _Python3_Compiler_REASON_FAILURE:INTERNAL=
 //Development reason failure
 _Python3_Development_REASON_FAILURE:INTERNAL=
-_Python3_EXECUTABLE:INTERNAL=/home/graves/.espressif/tools/python/v5.5.3/venv/bin/python
+_Python3_EXECUTABLE:INTERNAL=/home/graves/.espressif/python_env/idf5.5_py3.14_env/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;5;32;64;;;abi3;/usr/lib/python3.14;/home/graves/.espressif/tools/python/v5.5.3/venv/lib/python3.14;/home/graves/.espressif/tools/python/v5.5.3/venv/lib/python3.14/site-packages;/home/graves/.espressif/tools/python/v5.5.3/venv/lib/python3.14/site-packages
-_Python3_INTERPRETER_SIGNATURE:INTERNAL=a48730736e27dff7989eccd21e496541
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;7;32;64;;;abi3;/usr/lib/python3.14;/home/graves/.espressif/python_env/idf5.5_py3.14_env/lib/python3.14;/home/graves/.espressif/python_env/idf5.5_py3.14_env/lib/python3.14/site-packages;/home/graves/.espressif/python_env/idf5.5_py3.14_env/lib/python3.14/site-packages
+_Python3_INTERPRETER_SIGNATURE:INTERNAL=b094283ba60112adfa3ae1781f1839ab
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 
