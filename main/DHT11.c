@@ -1,7 +1,4 @@
 #include "DHT11.h"
-#include "freertos/idf_additions.h"
-#include "freertos/projdefs.h"
-#include <stdio.h>
 
 uint8_t dht11_buffer[5] = {0};
 
