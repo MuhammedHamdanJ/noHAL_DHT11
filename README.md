@@ -12,6 +12,7 @@ The app_main creates two tasks -- the DHT11 task and the Logger task -- and the 
 - DHT11 Task: Initialises the DHT11 and executes a read once every 2.5s. The data is queued to the logger task.
 - Logger Task: The logger initialises and waits on max delay on low priority, This makes sure that it never blocks the time sensitive code of the DHT11.
 
+```
 Main
 ├── DHT11.c
 ├── DHT11.h
@@ -20,6 +21,7 @@ Main
 ├── main.c
 └── main.h
 
+```
 ## Hardware Used
 - ESP32-WROOM Devboard
 - DHT11 Temperature and Humidity Sensor
